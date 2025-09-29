@@ -1,0 +1,70 @@
+아래의 조건을 모두 적용하여, 아래의 요구사항을 모두 구현할 것.
+구현 결과를 체크리스트로 반환할 것.
+
+
+==============================================
+
+조건-커서룰) 아래의 커서룰을 적용하여 작업하고, 이 작업이 끝나면 해당 rules 적용 결과를 체크리스트로 반환할 것.
+            - @01-common.mdc
+            - @02-wireframe.mdc
+
+==============================================
+
+조건-파일경로) 구현될 TSX 파일경로: src/app/page.tsx
+조건-파일경로) 구현될 CSS 파일경로: src/index.module.css
+
+==============================================
+                - header: 100% × 210
+                - padding: 40px 48px 20px 48px
+                - header-top: 100% × 18
+                - gap: 24px
+                - header-body: 100% × 108
+                - header-body-left-top-contents: 802 * 60
+                - header-body-right-top-contents: 44 * 44
+                - header-body-bottom-contents: 56 * 28
+
+                - body: 100 * auto
+                - body-left: 42%  * 3871
+                - body-left-img-area: 100 % auto 4개, 세로 정렬, min-height: 966px
+                - gap: 0px
+
+핵심요구사항) body-left와 body-right의 gap: 40px 을 적용할것.
+                - body-right: 56% * auto
+                - body-right-img-area: 50 % auto 2개 가로 정렬
+                - body-right-card: 50% * auto, min-height: 783px
+                    padding: 32px, 24px, 
+                    imgSection: 100% * 563px,
+                    img: 100% * 100%, 이미지의 padding: 0, 을 적용할것
+                    contents: 100% * 61px
+                    addItemsWrap: 100% * 144
+                    gap: 10px
+                    addItem: 100% * 67
+
+핵심요구사항) body-right-card 는 1층에 2개의 카드를 정렬할것, 총 8개의 카드를 만들것.
+                - body-shadow-area-footer: 100% * 180
+                - body-btn-area-footer: 100% * 113
+
+                - footer: 100% × auto min-height: 504px
+                - gap: 12px
+                - padding 20px 48px
+                - footer-top: 100% * auto, min-height: 84px
+                - divLine: 100% 1, margin: 12px 0px
+                - footer-middle: 100% * 178
+                - gap: 12px
+                - footer-mimiddle-left: 62% * 178px
+                - footer-mimiddle-right: 38% * 178px
+                - gap: 12px
+                - footer-mimiddle-right-box1: 180px * 178
+                - footer-mimiddle-right-box2: 180px * 178
+                - footer-mimiddle-right-box3: 180px * 178
+                - footer-mimiddle-right-box4: 180px * 178       
+                - divLine: 100% 1, margin: 12px 0px
+                - footer-bottom: 60% * auto,  min-height: 120px 
+
+==============================================
+
+핵심요구사항) 구현된 와이어프레임의 border를 부여하여, 시각적으로 보이게할것.
+
+핵심요구사항) 공통컴포넌트는 다음의 규칙을 지켜 step-by-step 으로 구현하고, 적용 결과를 체크리스트로 반환할 것.
+                - className 전달: width만 허용할 것.
+

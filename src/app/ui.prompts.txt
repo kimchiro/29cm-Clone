@@ -1,0 +1,372 @@
+아래의 조건을 모두 적용하여, 아래의 요구사항을 모두 구현할 것.
+구현 결과를 체크리스트로 반환할 것.
+
+==============================================
+
+조건-피그마) 활용할 MCP:1zn7ec6l
+조건-피그마) 구현될 컴포넌트 노드ID(Body): 3:4490
+==============================================
+
+조건-커서룰) 아래의 커서룰을 적용하여 작업하고, 이 작업이 끝나면 해당 rules 적용 결과를 체크리스트로 반환할 것.
+            - @01-common.mdc
+            - @02-wireframe.mdc
+            - @03-ui.mdc
+
+==============================================
+
+조건-파일경로) 구현될 TSX 파일경로: src/app/page.tsx
+조건-파일경로) 구현될 CSS 파일경로: src/app/index.module.css
+조건-파일경로) 사용될 Image파일경로: public/logo.png
+조건-파일경로) 사용될 Image파일경로: public/icons
+
+==============================================
+
+핵심요구사항) 시각적으로 표현한 와이어프레임 border 혹은 background-color를 지울것.
+
+핵심요구사항) 완성된 컴포넌트를 페이지에서 import하여 연결시킬 것.
+            - 연결될 경로: src/app/layout.tsx
+
+핵심요구사항) 레이아웃 페이지를 모던한 디자인 스타일로 구현할 것.
+            - 기능은 구현하지 말 것.
+
+
+핵심요구사항) 공통컴포넌트는 다음의 규칙을 지켜 step-by-step 으로 구현하고, 적용 결과를 체크리스트로 반환할 것.
+핵심요구사항) headerTop의 좌측에 로고를 배치할것.
+핵심요구사항) headerTop의 우측에 mypage, mylike, shoppingbag, login 메뉴를 구현할것.
+핵심요구사항) headerTop의 우측 메뉴의 기능은 구현하지 말것.
+
+
+핵심요구사항) 현재 구현된 우측메뉴가 피그마와 다른데, 동일하게 아이콘 + 텍스트메뉴 로 구현할것.
+핵심요구사항) 아이콘 사이즈 18 * 18 색상 black
+핵심요구사항) 텍스트메뉴 font-size: 10px, line-height: 12px font-weight: 200
+핵심요구사항) headerTop의 padding: 0으로 지정할것.
+
+
+====================================================================
+
+조건-피그마) 활용할 MCP:1zn7ec6l
+조건-피그마) 구현될 컴포넌트 노드ID(Body): 3:4510
+
+핵심요구사항) headerBodyLeftTop의 
+                - font-size: 40px,
+                - font-weight: 700,
+                - line-height: 60px
+                을 적용할것.
+                
+핵심요구사항) headerBodyLeftTop의 
+                - Special-Order, 
+                - Showcase, 
+                - PT, 
+                - 29Magazine 
+                텍스트 메뉴를 구현할것. 
+                - gap: 20px
+            핵심요구사항) 텍스트 메뉴가 hover 일시 하단에 2px solid #black 스타일을 추가할것
+
+핵심요구사항) headerBodyRightTop의 
+                파일경로)  public/icons/search.png 를 사용하여, 
+                - width: 44px,
+                - height: 44px,
+                검색버튼을 구현할것, 기본 버튼 스타일을 제외할것.
+
+핵심요구사항)  headerBodyBottom의
+                - BEST,
+                - WOMEN,
+                - MEN,
+                - INTERIOR,
+                - KITCHEN,
+                - ELECTRONICS,
+                - DIGITAL,
+                - BEAUTY,
+                - FOOD,
+                - LEISURE,
+                - KIDS,
+                - CULTURE,
+                - EARTH
+                텍스트 메뉴를 구현할것,
+                - gap: 20px,
+                - font-size: 16px,
+                - font-weight: 600,
+                핵심요구사항) 텍스트 메뉴가 hover 일시 하단에 2px solid #black 스타일을 추가할것
+                
+핵심요구사항)  EARTH 와 Event 사이에 중간 
+                - 세로 구분선을 2 * 20,
+                - border: 1px soild #E4E4E4
+                - color: #E4E4E4 배치할것.
+                
+핵심요구사항)
+                - Event,
+                - Lookbook,
+                텍스트 메뉴를 구현할것,
+                font-size: 16px,
+                font-weight: 200,
+                font-style: Display ExtraLight Italic
+
+핵심요구사항) headerBodyBottom의 
+                - padding: 0 으로 지정할것.
+
+=================================================================
+기존히스토리-참고만) 
+=================================================================
+
+조건-피그마) 활용할 MCP:77x6qk1h
+조건-피그마) 구현될 컴포넌트 노드ID(Body): 1:un0fiqh8
+=================================================================
+
+조건-커서룰) 아래의 커서룰을 적용하여 작업하고, 이 작업이 끝나면 해당 rules 적용 결과를 체크리스트로 반환할 것.
+            - @01-common.mdc
+            - @02-wireframe.mdc
+            - @03-ui.mdc
+=================================================================
+
+핵심요구사항) footer의 배경색을 #FFFFFF 로 지정할것.
+
+핵심요구사항) footerTop의 padding: 0 을 지정할것.
+
+조건-파일경로) 사용될 Image파일경로: public/icons/right-arrow.png
+
+핵심요구사항) footerTop의 좌상단의 고객센터 1660-2929 텍스트를 배치할것.
+                - font-size: 16px,
+                - font-weight: 700
+        
+핵심요구사항) 고객센터 하단 gap: 6px 거리에, 운영시간: 평일 09:00 ~ 18:00 (점심시간 12:00 ~ 13:00 제외) 텍스트를 배치할것.
+                - font-size: 12px,
+                - font-weight: 500,
+                - color: #A0A0A0
+
+핵심요구사항) footerTopLeft: 100 * auto
+
+핵심요구사항) 운영시간 좌하단에 FAQ, 1:1문의 버튼을 구현할것,
+                
+                버튼 그룹의 간격
+                - gap: 4px
+
+                버튼의 gap: 20 거리에 right-arrow 아이콘을 배치할것.
+                - border-radius: 2px
+                - gap: 20px,
+                - padding: 6px 8px,
+                - font-size: 18px,
+                - color: white,
+                - background-color: black,
+                - icon: 12 * 12
+
+핵심요구사항) 버튼 그룹 우측에 아이콘 그룹을 구현할것,
+                footerTop의 영역의 좌측끝에 버튼그룹을 배치하고,
+                footerTop의 영역의 우측끝에 아이콘그룹을 배치할것.
+
+            조건-파일경로) 사용될 Image파일경로: public/btn/instagram.png
+            조건-파일경로) 사용될 Image파일경로: public/btn/youtube.png
+            조건-파일경로) 사용될 Image파일경로: public/btn/apple.png
+            조건-파일경로) 사용될 Image파일경로: public/btn/google-playstore.png
+
+                - instagram, youtube, apple, google-playstore 순서로 배치할것.
+                - size: 30 * 30,
+                - gap: 8px
+
+================================================================================
+ 
+핵심요구사항) footerMiddleLeft에 NOTICE 라는 tilte 를 좌 상단에 배치할것
+                flex-start 를 적용할것,
+                
+                 NOTICE 속성 
+                    - font-size: 13px,
+                    - font-weight: 700
+
+            하단 12px에 공지사항 리스트를 구현할것. 글앞에 [공지] 를 추가할것.
+                 리스트내용 
+                    - 개인정보 보호 및 자사몰·직거래 유도 주의 요청
+                    - 2025 추석 연휴 고객센터 휴무 및 배송/반품 일정 안내
+                    - 개인정보 처리방침 개정 예정 안내 (시행일: 2025년 9월 24일)
+                    - 재입고 알림 및 상품 옵션별 배송일정 서비스 개선 안내
+                    - 개인정보처리방침 개정 예정 안내(시행일: 2025년 9월5일)
+
+                    리스트 속성
+                        gap: 10px,
+                        font-size: 12px,
+                        font-weight: 400
+
+
+
+핵심요구사항) footerMiddlerRigthBox 안에 리스트를 구현할것.
+                    요소를 flex-start로 정렬할것.
+
+                    Box1 안에  ABOUT US 텍스트가 부모 
+                        - 29CM 소개,
+                        - 인재채용,
+                        - 상시 할인 혜택
+                    이 자식인 리스트를 구현할것.
+
+                    Box2 안에  MY ORDER 텍스트가 부모 
+                        - 주문배송,
+                        - 취소/교환/반품 내역,
+                        - 상품리뷰 내역,
+                        - 증빙서류발급
+                    이 자식인 리스트를 구현할것.
+
+                    Box3 안에 MY ACCOUNT 텍스트가 부모
+                        - 회원정보수정,
+                        - 나의 멥버십 등급,
+                        - 마일리지현황,
+                        - 쿠폰
+                    이 자식인 리스트를 구현할것.
+
+
+                    Box4 안에 HELP 텍스트가 부모
+                        - 1:1 문의,
+                        - 입점 및 제휴 문의,
+                        - 상품 Q&A내역,
+                        - 공지사항,
+                        - FAQ,
+                        - 고객의 소리
+                    이 자식인 리스트를 구현할것.
+
+핵심요구사항) footerMiddlerRigthBox안에 부모텍스트에
+                        - font-size: 13px,
+                        - font-weight: 700
+                        - gap: 14px
+
+                    자식텍스트에
+                        - font-size: 12px,
+                        - font-weight: 400
+                        - gap: 10px
+
+
+
+핵심요구사항) footerBottom 좌측 상단에
+                위 아래 gap: 14px
+
+                개인정보 처리방침,
+                이용약관, 
+                분쟁해결기준,
+                안전거래센터,
+                결제대행 위탁사
+                텍스트 메뉴를 구현할것.
+                
+                양옆 gap: 10px,
+
+                개인정보 처리방침 텍스트는
+                    - font-size: 11px,
+                    - font-weight: 700
+
+                나머지 메뉴는 
+                    - font-size: 11px,
+                    - font-weight: 500
+                
+                메뉴 사이에 세로 구분선을 배치할것.
+                   size 1 * 13
+                   color: #C4C4C4
+                
+
+              footerBottom에
+                상호명: (주)무신사,
+                사업장소재지: 서울특별시 성동구 아차산로 13길 11, 1층 (성수동2가, 무신사캠퍼스 N1),
+                팩스: 070-8622-7737,
+                사업자등록번호: 211-88-79575,
+                통신판매업신고: 2022-서울성동-01952,
+                
+                속성:
+                    color: #5D5D5D,
+                    font-size: 9px,
+                    font-weight: 500,
+                    양옆 gap: 12px
+                텍스트를 배치할것
+
+                이후 우측에 
+                padding: 5px 7px,
+                color: white,
+                background: #A0A0A0
+
+                사업자정보확인 이라는 버튼을 구현할것.
+                다음 밑줄에
+                전화번호: 1660-2929,
+                이메일: customer@29cm.co.kr,
+                대표: 조만호, 박준모,
+                호스팅서비스: (주)무신사,
+                텍스트를 배치할것
+                다음 밑줄에
+                일부 상품의 경우 29CM는 통신판매의 당사자가 아닌 통신판매중개자로서 상품, 상품정보, 거래에 대한 책임이 제한될 수 있으므로, 각 상품 페이지에서 구체적인 내용을 확인하시기 바랍니다. 
+                gap: 14px
+                당사는 고객님이 현금 결제한 금액에 대해 우리은행과 채무지급보증 계약을 체결하여 안전거래를 보장하고 있습니다. 서비스 가입 사실 확인 텍스트를 배치할것.
+                서비스 가입 사실 확인 텍스트엔 밑줄 스타일을 추가할것. 
+
+
+
+================================================================================
+
+
+핵심요구사항) bodyRightCard에 border-left: 1px solid #C4C4C4를 적용할것.
+
+
+핵심요구사항) contents 상단에 tilte을
+                - font-size: 21px,
+                - font-weight: bold,
+
+            하단에 description 
+                - font-size: 14px,
+                - font-weight: regular 를 적용할것.
+            
+            contents에 flex-start 를 적용할것.
+            
+            card1번
+             - tilte: 과거와 현재의 교차
+             - description: 고전적인 테일러링과 낭만을 현대적으로 재해석한 낫띵리튼을 가장 먼저 소개해요.
+
+            card1번
+             - tilte: 크루의 손끝에서 완성된 가방
+             - description: 유르트 크루가 디자인부터 제작까지 참여한 크래프트 에디션을 확인해 보세요.
+
+            card3번
+             - tilte: 특별한 가을 스타일링
+             - description: 데베시용의 모카신과 함께 나만의 가을 스타일링을 완성하세요.
+
+            card4번
+             - tilte: 다가온 가을을 위해
+             - description: 아침저녁으로 신성한 기온에 어울리는 아웃도어 상품들만 모았어요.
+
+            card5번
+             - tilte: 과거와 현재의 교차
+             - description: 고전적인 테일러링과 낭만을 현대적으로 재해석한 낫띵리튼을 가장 먼저 소개해요.
+
+            card6번
+            - tilte: 다가온 가을을 위해
+             - description: 아침저녁으로 신성한 기온에 어울리는 아웃도어 상품들만 모았어요.
+
+
+핵심요구사항) addItemsWrap에 gap: 10px 을 적용할것.
+
+핵심요구사항) addItem에
+            - border-top: 1px soild #C4C4C4적용할것.
+
+================================================================================
+
+
+핵심요구사항) addItemContentWrap을 추가할것. 사이즈 100 * 56 .
+
+핵심요구사항) addItemContentWrap에 좌측에 56 * 56 이미지를 배치할것. 
+                margin-top: 9px;
+
+
+                이미지파일경로)addItem에는  public/main-right/Border 로 시작하는 이미지만 순서대로 사용해
+                - gap: 8px 거리에 텍스트영역을 구현할것, 
+                        - width: auto, height: auto, flex-start
+
+                - 상단 텍스트는
+                    - font-size: 10px,
+                    - font-weight: blod,
+                - 중단 텍스트는
+                    - font-size: 11px,
+                    - font-weight: regular,
+                - 하단 좌측텍스트:
+                    - font-size: 12px,
+                    - font-weight: blod,
+                    - color: #FF4800 
+                - 하단 우측텍스트:
+                    - font-size: 12px,
+                    - font-weight: blod,
+                    - color: black 
+
+
+
+핵심요구사항) addItemContentWrap 우측끝에 52 * 52 사이즈에 public/icons/like.png를 배치할것.
+
+
+================================================================================

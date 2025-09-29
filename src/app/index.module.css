@@ -1,0 +1,1001 @@
+/* Layout Container */
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 auto;
+  background-color: #ffffff;
+}
+
+/* Header Section */
+.header {
+  width: 100%;
+  height: 210px;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  padding: 40px 48px 20px 48px;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+.headerTop {
+  width: 100%;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px; /* gap: 24px */
+  background-color: #ffffff;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.headerTopLeft {
+  display: flex;
+  align-items: center;
+}
+
+.headerTopRight {
+  display: flex;
+  align-items: center;
+}
+
+.topMenuItems {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.topMenuItem {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10px;
+  line-height: 12px;
+  font-weight: 200;
+  color: #000000;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  text-decoration: none;
+}
+
+.topMenuItem:hover {
+  color: #333333;
+}
+
+.menuIcon {
+  object-fit: contain;
+  filter: brightness(0);
+  transition: filter 0.2s ease;
+}
+
+.topMenuItem:hover .menuIcon {
+  filter: brightness(0.3);
+}
+
+.headerBody {
+  width: 100%;
+  height: 108px;
+  display: flex;
+  flex-direction: column;
+}
+
+.headerBodyTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.headerBodyLeftTop {
+  width: 802px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.headerBodyLeftTopMenu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.headerBodyLeftTopMenu span {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 60px;
+  color: #000000;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 2px;
+}
+
+.headerBodyLeftTopMenu span:hover {
+  color: #333333;
+  border-bottom: 2px solid #000000;
+}
+
+.headerBodyRightTop {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.searchButton {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s ease;
+}
+
+.searchButton:hover {
+  opacity: 0.8;
+}
+
+.searchIcon {
+  object-fit: contain;
+}
+
+.headerBodyBottom {
+  width: 56%;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.headerBodyBottomLeft {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  
+}
+
+.mainCategories {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.mainCategories span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 2px;
+}
+
+.mainCategories span:hover {
+  color: #333333;
+  border-bottom: 2px solid #000000;
+}
+
+.verticalDivider {
+  width: 2px;
+  height: 20px;
+  margin: 0 20px;
+  border: 1px solid #E4E4E4;
+  background-color: #E4E4E4;
+}
+
+.headerBodyBottomRight {
+  display: flex;
+  align-items: center;
+}
+
+.subCategories {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.subCategories span {
+  font-size: 16px;
+  font-weight: 200;
+  font-style: italic;
+  color: #000000;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.subCategories span:hover {
+  color: #333333;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  cursor: pointer;
+  object-fit: contain;
+}
+
+.headerNav {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.navItem {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333333;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.navItem:hover {
+  color: #000000;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.searchContainer {
+  display: flex;
+  align-items: center;
+}
+
+.searchInput {
+  width: 280px;
+  height: 44px;
+  padding: 0 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.searchInput:focus {
+  border-color: #333333;
+}
+
+.headerIcons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.iconItem {
+  font-size: 14px;
+  color: #666666;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.iconItem:hover {
+  color: #333333;
+}
+
+/* Main Section */
+.body {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+}
+
+/* Body Container */
+.bodyContainer {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  gap: 40px; /* body-left와 body-right 사이 gap: 40px 추가 */
+}
+
+/* Body Left Section */
+.bodyLeft {
+  width: 42%;
+  height: 3871px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0px; /* gap: 0px로 변경 */
+  padding: 0;
+}
+
+.bodyLeftImgArea {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bodyLeftImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Body Right Section */
+.bodyRight {
+  width: 56%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* Body Right Image Container - 가로 정렬을 위한 컨테이너 */
+.bodyRightImgContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Body Right Image Area */
+.bodyRightImgArea {
+  width: 50%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bodyRightImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Body Right Cards */
+.bodyRightCards {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.cardRow {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0;
+  
+}
+
+.bodyRightCard {
+  width: 50%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  border-left: 1px solid #C4C4C4;
+  padding: 32px 24px;
+}
+
+.imgSection {
+  width: 100%;
+  height: 563px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.cardImg {
+  width: 100%; /* 100% × 100%로 변경 */
+  height: 100%; /* 100% × 100%로 변경 */
+  object-fit: cover;
+  padding: 0; /* padding: 0 적용 */
+}
+
+.contents {
+  width: 100%;
+  height: 61px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  margin-bottom: 10px;
+  gap: 4px;
+}
+
+.contents .title {
+  font-size: 21px;
+  font-weight: bold;
+  color: #000000;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.contents .description {
+  font-size: 14px;
+  font-weight: normal;
+  color: #000000;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.contents p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000000;
+  margin: 0;
+  text-align: center;
+}
+
+.addItemsWrap {
+  width: 100%;
+  height: 144px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.addItem {
+  width: 100%;
+  height: 67px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  border-top: 1px solid #C4C4C4;
+  border-radius: 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: #333333;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.addItem:hover {
+  background-color: #f8f9fa;
+}
+
+/* addItemContentWrap 스타일 추가 */
+.addItemContentWrap {
+  width: 100%;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* 좌측 이미지 스타일 */
+.addItemImage {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  flex-shrink: 0;
+  margin-top: 9px;
+}
+
+/* 텍스트 영역 스타일 */
+.addItemTextArea {
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex: 1;
+  gap: 2px;
+}
+
+/* 상단 텍스트 */
+.addItemTopText {
+  font-size: 10px;
+  font-weight: bold;
+  color: #000000;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* 중단 텍스트 */
+.addItemMiddleText {
+  font-size: 11px;
+  font-weight: normal;
+  color: #000000;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* 하단 텍스트 컨테이너 */
+.addItemBottomTextContainer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* 하단 좌측 텍스트 (할인가) */
+.addItemBottomLeftText {
+  font-size: 12px;
+  font-weight: bold;
+  color: #FF4800;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* 하단 우측 텍스트 (원가) */
+.addItemBottomRightText {
+  font-size: 12px;
+  font-weight: bold;
+  color: #000000;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* 우측 좋아요 아이콘 */
+.addItemLikeIcon {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  background-color: white;
+  border-radius: 4px;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+.addItemLikeIcon:hover {
+  opacity: 0.8;
+}
+
+
+
+/* Footer Section */
+.footer {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+  padding: 20px 48px;
+  box-sizing: border-box;
+  gap: 12px;
+}
+
+.footerTop {
+  width: 100%;
+  height: 84px;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.footerTopLeft {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  width: 100%;
+}
+
+.customerServiceTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000000;
+  line-height: 1.2;
+}
+
+.operatingHours {
+  font-size: 12px;
+  font-weight: 500;
+  color: #A0A0A0;
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+.bottomSection {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.buttonGroup {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  justify-content: flex-start;
+
+}
+
+.iconButtonGroup {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.iconButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: opacity 0.2s ease;
+}
+
+.iconButton:hover {
+  opacity: 0.8;
+}
+
+.socialIcon {
+  object-fit: contain;
+}
+
+.serviceButton {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 6px 8px;
+  font-size: 18px;
+  color: white;
+  background-color: black;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.serviceButton:hover {
+  opacity: 0.8;
+}
+
+.serviceButton span {
+  font-size: 18px;
+  font-weight: 400;
+  color: white;
+}
+
+.arrowIcon {
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.footerMiddle {
+  width: 100%;
+  height: 178px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  color: #000000;
+  box-sizing: border-box;
+}
+
+.footerMiddleLeft {
+  width: 62%;
+  height: 178px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+
+.noticeSection {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.noticeTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 12px 0;
+  padding: 0;
+}
+
+.noticeList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.noticeList li {
+  font-size: 12px;
+  font-weight: 400;
+  color: #000000;
+  line-height: 1.4;
+}
+
+.footerMiddleRight {
+  width: 38%;
+  height: auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  box-sizing: border-box;
+
+}
+
+.footerMiddleRightBox {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 14px;
+  box-sizing: border-box;
+}
+
+.footerBox {
+  width: 180px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.boxTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 14px 0;
+  padding: 0;
+}
+
+.boxList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.boxList li {
+  font-size: 12px;
+  font-weight: 400;
+  color: #000000;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.boxList li:hover {
+  color: #666666;
+}
+
+.footerBottom {
+  width: 60%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  color: #000000;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.footerBottomContent {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 14px;
+  padding: 14px 0;
+}
+
+/* 상단 메뉴 스타일 */
+.footerBottomMenu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0;
+}
+
+.privacyPolicy {
+  font-size: 11px;
+  font-weight: 700;
+  color: #000000;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.privacyPolicy:hover {
+  color: #666666;
+}
+
+.menuItem {
+  font-size: 11px;
+  font-weight: 500;
+  color: #000000;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.menuItem:hover {
+  color: #666666;
+}
+
+.menuDivider {
+  width: 1px;
+  height: 13px;
+  background-color: #C4C4C4;
+  border: none;
+}
+
+/* 회사 정보 첫 번째 줄 */
+.companyInfoFirst {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.companyInfoFirst span {
+  font-size: 9px;
+  font-weight: 500;
+  color: #5D5D5D;
+  line-height: 1.2;
+}
+
+.businessInfoButton {
+  padding: 5px 7px;
+  color: white;
+  background: #A0A0A0;
+  border: none;
+  font-size: 9px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.businessInfoButton:hover {
+  background: #888888;
+}
+
+/* 회사 정보 두 번째 줄 */
+.companyInfoSecond {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.companyInfoSecond span {
+  font-size: 9px;
+  font-weight: 500;
+  color: #5D5D5D;
+  line-height: 1.2;
+}
+
+/* 면책 조항 */
+.disclaimer {
+  width: 100%;
+  margin-top: 2px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.disclaimerFirstLine {
+  font-size: 9px;
+  font-weight: 500;
+  color: #5D5D5D;
+  line-height: 1.4;
+}
+
+.disclaimerSecondLine {
+  font-size: 9px;
+  font-weight: 500;
+  color: #5D5D5D;
+  line-height: 1.4;
+}
+
+.underlineText {
+  text-decoration: underline;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.underlineText:hover {
+  color: #666666;
+}
+
+.divLine {
+  width: 100%;
+  height: 1px;
+  margin: 12px 0px;
+  box-sizing: border-box;
+  color: #000000;
+  border: 1px solid #E4E4E4;
+}
+
+/* Body Shadow Area Footer */
+/* .bodyShadowAreaFooter {
+  width: 100%;
+  height: 60px;
+  background: linear-gradient(to top, #FFFFFF 100%, rgba(255, 255, 255, 0.1) 0%);
+  border-bottom: 1px solid #C4C4C4;
+} */
+
+/* Body Button Area Footer */
+.bodyBtnAreaFooter {
+  width: 100%;
+  height: auto;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+}
+/* 
+.moreButton {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 16px 60px;
+  border: 1px solid #C4C4C4;
+  background: #FFFFFF;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  font-size: 14px;
+  font-weight: 400;
+  color: #000000;
+}
+
+.moreButton:hover {
+  opacity: 0.8;
+}
+
+.moreButton span {
+  font-size: 14px;
+  font-weight: 400;
+  color: #000000;
+}
+
+.downArrowIcon {
+  object-fit: contain;
+} */
+
